@@ -1,0 +1,16 @@
+ RUN v2.0.0 /work/demo
+
+ ❯ src/api.test.ts (3 tests | 1 failed) 20ms
+   × rejects empty > returns bad request
+
+ FAIL  src/api.test.ts > rejects empty > returns bad request
+AssertionError: expected 200 to be 400
+ ❯ src/api.test.ts:42:19
+     40| test('returns bad request', () => {
+     41|   const response = request('');
+     42|   expect(response.status).toBe(400);
+       |                           ^
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 2 passed (3)
+   Duration  500ms

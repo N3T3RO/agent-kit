@@ -1,0 +1,8 @@
+node_modules/
+.agent-kit/logs/
+.agent-kit/state/
+.claude/settings.local.json
+*.bak-*
+.env
+.env.*
+!.env.example

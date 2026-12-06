@@ -1,0 +1,10 @@
+=== RUN   TestHappy
+--- PASS: TestHappy (0.00s)
+=== RUN   TestRejectsEmpty
+    api_test.go:42: got 200, want 400
+--- FAIL: TestRejectsEmpty (0.00s)
+FAIL
+FAIL	example.com/demo/api	0.005s
+ok  	example.com/demo/model	0.010s
+?   	example.com/demo/cmd	[no test files]
+FAIL

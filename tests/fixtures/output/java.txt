@@ -1,0 +1,12 @@
+[INFO] Scanning for projects...
+[INFO] Running com.demo.ApiTest
+[ERROR] Tests run: 3, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.1 s <<< FAILURE! -- in com.demo.ApiTest
+[ERROR] com.demo.ApiTest.rejectsEmpty -- Time elapsed: 0.02 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <400> but was: <200>
+	at com.demo.ApiTest.rejectsEmpty(ApiTest.java:42)
+[INFO] Results:
+[ERROR] Failures:
+[ERROR]   ApiTest.rejectsEmpty:42 expected: <400> but was: <200>
+[ERROR] Tests run: 3, Failures: 1, Errors: 0, Skipped: 0
+[INFO] BUILD FAILURE
+[INFO] Total time:  2.000 s
